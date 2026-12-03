@@ -92,6 +92,12 @@ public:
     {
         return _root == nullptr;
     }
+    bool isLeaf() const
+    {
+    return !isEmpty()
+        && !_root->_lft
+        && !_root->_rgt;
+    }
 
     std::size_t size() const
     {
